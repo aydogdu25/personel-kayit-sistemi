@@ -1,4 +1,4 @@
-# 📌 Personel Kayıt Sistemi
+# Personel Kayıt Sistemi
 
 ## 📝 Proje Hakkında
 
@@ -11,38 +11,39 @@ güncellemek gibi temel işlemleri gerçekleştirmektir.
 
 ## 🎯 Özellikler
 
--   📂 **Yeni personel ekleme**\
--   🗑️ **Kayıt silme**\
--   ✏️ **Kayıt güncelleme**\
--   🔍 **Personel bilgilerini listeleme**\
--   💾 **Veri grafiklerini görüntüleme**\
--   📑 **Veri istatistiklerini listeleme**\
+-   📂 **Yeni personel ekleme**
+-   🗑️ **Kayıt silme**
+-   ✏️ **Kayıt güncelleme**
+-   🔍 **Personel bilgilerini listeleme**
+-   💾 **Veri grafiklerini görüntüleme**
+-   📑 **Veri istatistiklerini listeleme**
 
 ------------------------------------------------------------------------
 
 ## ⚙️ Kullanılan Teknolojiler
 
--   **C# (.NET Framework / WinForms)**\
--   **SQL Server LocalDB / SQLite** (opsiyonel olarak)\
+-   **C# (.NET Framework / WinForms)**
+-   **SQL Server LocalDB / SQLite** 
 -   **ADO.NET** ile veritabanı bağlantısı
 
 ------------------------------------------------------------------------
 
-## 🖼️ Ekran Görüntüsü (Opsiyonel)
+## 🖼️ Ekran Görüntüleri
 
-Giriş Ekranı:
+**Giriş Ekranı:**
 
-    ![Giriş Ekranı](screenshots/1.jpg)
+![Giriş Ekranı](screenshots/1.jpg)
 
-Ana Ekran:
+**Ana Ekran:**
 
-	![Ana Ekran](screenshots/2.jpg)
+![Ana Ekran](screenshots/2.jpg)
 
-Grafikler:
+**Grafikler:**
 
-	![Grafikler](screenshots/3.jpg)
+![Grafikler](screenshots/3.jpg)
 
-İstatistikler:
+**İstatistikler:**
 
-	![İstatistikler](screenshots/4.jpg)
+![İstatistikler](screenshots/4.jpg)
+
 ------------------------------------------------------------------------
